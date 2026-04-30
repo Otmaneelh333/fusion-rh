@@ -1,0 +1,10 @@
+Voici l’accès aux fichiers JSON des workflows :
+https://drive.google.com/drive/folders/1vbi-ywtX4LzUFc6u3Snv_lMI3f_yF8oc?usp=sharing
+
+Remarque :
+Notre push de la partie JSON des workflows est bloqué par GitHub. Nous avons commité des informations sensibles (Google OAuth) dans le repository, et GitHub (via Push Protection) refuse automatiquement le push.
+
+Dans nos fichiers JSON, nous avons :
+client_id
+client_secret
+refresh_token
