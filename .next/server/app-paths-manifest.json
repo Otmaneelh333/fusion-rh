@@ -1,0 +1,10 @@
+{
+  "/conflits/page": "app/conflits/page.js",
+  "/conflit/nouveau/page": "app/conflit/nouveau/page.js",
+  "/rappels/page": "app/rappels/page.js",
+  "/contrats/page": "app/contrats/page.js",
+  "/risques/page": "app/risques/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/departs/page": "app/departs/page.js",
+  "/essais/[id]/page": "app/essais/[id]/page.js"
+}

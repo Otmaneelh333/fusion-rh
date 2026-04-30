@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(node /c/Users/Stamane/Desktop/fusion-rh/node_modules/typescript/bin/tsc --noEmit)",
+      "Bash(node -e \"const pkg = require\\('./node_modules/date-fns/package.json'\\); console.log\\(pkg.version\\)\")",
+      "Bash(node -e \"const { parseISO, format, formatDistanceToNow, differenceInDays, subMonths, isSameMonth, isToday } = require\\('./node_modules/date-fns'\\); console.log\\({ parseISO: typeof parseISO, format: typeof format, formatDistanceToNow: typeof formatDistanceToNow, differenceInDays: typeof differenceInDays, subMonths: typeof subMonths, isSameMonth: typeof isSameMonth, isToday: typeof isToday }\\)\")",
+      "Bash(node -e \"const types = require\\('./node_modules/date-fns/typings.d.ts'\\); console.log\\('found'\\)\")",
+      "Bash(node -e \"const d = JSON.parse\\(require\\('fs'\\).readFileSync\\('/dev/stdin', 'utf8'\\)\\); console.log\\(JSON.stringify\\({types: d.types, exports: Object.keys\\(d.exports || {}\\).slice\\(0,5\\)}, null, 2\\)\\)\")",
+      "Bash(node -e \"const pkg = require\\('./node_modules/date-fns/package.json'\\); const exp = pkg.exports['.']; console.log\\(JSON.stringify\\(exp, null, 2\\)\\)\")",
+      "Bash(npm run *)"
+    ]
+  }
+}
